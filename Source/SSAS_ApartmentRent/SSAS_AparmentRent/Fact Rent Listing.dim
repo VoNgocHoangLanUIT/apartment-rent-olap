@@ -1,0 +1,264 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="c53f3a54-7b25-4e5b-bf10-9533267988ef" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Rent Listing</ID>
+  <Name>Fact Rent Listing</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="0ae627bd-f9e1-47e5-b129-12e28107b9ed">
+    <DataSourceViewID>Apartment Rent WH</DataSourceViewID>
+  </Source>
+  <UnknownMember>Visible</UnknownMember>
+  <ErrorConfiguration dwd:design-time-name="077887e7-1820-4b1b-852b-cbf4a95cb4b9">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="128479f1-78c2-4ef8-9b5e-962aa8e92b3d">
+      <ID>Rentlisting Id</ID>
+      <Name>Rentlisting Id</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="c2a87da7-f421-406c-916d-d3d68dba8291">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e1867f25-7af5-43e5-a70e-417f3a5aba66">
+            <TableID>dbo_Fact_RentListing</TableID>
+            <ColumnID>rentlisting_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="169b0c63-8e52-4ff4-ab2e-0bac3b4846db">
+          <AttributeID>Hasphoto</AttributeID>
+          <Name>Hasphoto</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5b391aea-aa1a-45f6-9d09-036e1c7e9887">
+          <AttributeID>Feeflag</AttributeID>
+          <Name>Feeflag</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5a79c8df-75b2-4b19-aebd-3493af4881b0">
+          <AttributeID>Category Id</AttributeID>
+          <Name>Category Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="b0f85302-67e6-4c31-aa43-d1dbc974f850">
+          <AttributeID>Date Id</AttributeID>
+          <Name>Date Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cd9949d6-f22f-4171-9785-6d63448f7417">
+          <AttributeID>Source Id</AttributeID>
+          <Name>Source Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3e66f709-44df-4ab5-b7e7-0c2bf6dbd5a2">
+          <AttributeID>Pricetype Id</AttributeID>
+          <Name>Pricetype Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="7edf649d-7fbc-4d1b-a251-576af1a7d656">
+          <AttributeID>Location Id</AttributeID>
+          <Name>Location Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c8261f6b-ce6d-4f0e-b11d-336c05f87661">
+          <AttributeID>Property Id</AttributeID>
+          <Name>Property Id</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="47f7fc9a-f4b2-4c82-9558-ea3486aeabbe">
+          <AttributeID>Petpolicy Id</AttributeID>
+          <Name>Petpolicy Id</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="092c7df5-7eec-42c6-8dc5-ac91a5996b7f">
+      <ID>Hasphoto</ID>
+      <Name>Hasphoto</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="91f08057-cb74-40a3-a29d-dc74b62a8a51">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a1edaab8-085f-4a61-9eb6-16293dfb72e1">
+            <TableID>dbo_Fact_RentListing</TableID>
+            <ColumnID>hasphoto</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5957a34f-db4e-4b77-96eb-f0f9d0d3a478">
+      <ID>Feeflag</ID>
+      <Name>Feeflag</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f2dcb1d4-2f04-475b-8835-a499ab9eb8be">
+          <DataType>Boolean</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4416a5e5-0a2f-4279-b84d-912f4098bfa2">
+            <TableID>dbo_Fact_RentListing</TableID>
+            <ColumnID>feeflag</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2c4c2c3e-bdb0-46f0-81cf-75dc5c43e44a">
+      <ID>Category Id</ID>
+      <Name>Category Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="4a15fdb0-a526-49e9-8414-3b4d8a45d331">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="caa0a289-5702-4ff2-9f3b-4f793a421c8d">
+            <TableID>dbo_Dim_Category</TableID>
+            <ColumnID>category_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="cd7cf846-a6a9-4aa2-8889-5a309bdc7ac7">
+      <ID>Date Id</ID>
+      <Name>Date Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fb8eafa1-6f63-4ef9-bb72-d34b3943fb8f">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="0f47a5c2-dfef-401b-a0f7-3dcdcb85e20f">
+            <TableID>dbo_Dim_Date</TableID>
+            <ColumnID>date_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="efdd900a-e6b2-48fd-9792-a8c342c9b956">
+      <ID>Source Id</ID>
+      <Name>Source Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="20cb065d-a5b9-43b0-af71-7f457134d578">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="1f0beb2d-3ea7-43a1-9e86-56ec57a969ad">
+            <TableID>dbo_Dim_Source</TableID>
+            <ColumnID>source_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fc2f6183-54e7-4b18-ae45-c9d0566da698">
+      <ID>Pricetype Id</ID>
+      <Name>Pricetype Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fc177364-6394-42a8-9d1f-dcc0fd4499f4">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="99d29ffb-16f0-439d-b9dd-a7733552f70a">
+            <TableID>dbo_Dim_PriceType</TableID>
+            <ColumnID>pricetype_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="2883b4ea-3252-46f7-83b7-d0b778524574">
+      <ID>Location Id</ID>
+      <Name>Location Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="ffd5477c-2911-4c83-8216-eff6aa6f00b2">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6e0b4643-c9d0-4b63-8975-bf7ad3f67a66">
+            <TableID>dbo_Dim_Location</TableID>
+            <ColumnID>location_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="4a07459d-acf2-40c5-b7f8-e3007a641e77">
+      <ID>Property Id</ID>
+      <Name>Property Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="f55de5af-461b-4d16-9a40-60ab7f66ba0a">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ac53c0b0-4dd3-418f-bb6a-4fe837f7345d">
+            <TableID>dbo_Dim_Property</TableID>
+            <ColumnID>property_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="47a42043-8883-48bc-9111-b8632f071106">
+      <ID>Petpolicy Id</ID>
+      <Name>Petpolicy Id</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="e0ce95c5-cfb8-4a46-9cb2-aef22d9a240c">
+          <DataType>Integer</DataType>
+          <NullProcessing>UnknownMember</NullProcessing>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="264ca3a2-12e2-4d2b-9b33-c41c7907b857">
+            <TableID>dbo_Dim_PetPolicy</TableID>
+            <ColumnID>petpolicy_id</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

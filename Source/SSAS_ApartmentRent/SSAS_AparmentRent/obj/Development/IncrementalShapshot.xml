@@ -1,0 +1,117 @@
+﻿<DeploymentSnapshot xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0">
+  <Target>
+    <Database>SSAS_AparmentRent</Database>
+    <Server>DESKTOP-CUM5RDD</Server>
+    <ConnectionString>Data Source=DESKTOP-CUM5RDD;Timeout=0</ConnectionString>
+  </Target>
+  <Options>
+    <TransactionalDeployment>false</TransactionalDeployment>
+    <PartitionDeployment>DeployPartitions</PartitionDeployment>
+    <RoleDeployment>DeployRolesRetainMembers</RoleDeployment>
+    <ProcessingOption>DoNotProcess</ProcessingOption>
+    <OutputScript></OutputScript>
+    <ImpactAnalysisFile></ImpactAnalysisFile>
+    <ConfigurationSettingsDeployment>Deploy</ConfigurationSettingsDeployment>
+    <OptimizationSettingsDeployment>Deploy</OptimizationSettingsDeployment>
+    <WriteBackTableCreation>UseExisting</WriteBackTableCreation>
+  </Options>
+  <Snapshot>
+    <ObjectSnapshots>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.RelationalDataSource</Type>
+        <TimeStamp>II+x0jCxDqG9+PMSfDLBUGkI9NI=11/8/2025 7:15:05 PM11/8/2025 7:15:05 PM</TimeStamp>
+        <ID>
+          <String>Apartment Rent WH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.DataSourceView</Type>
+        <TimeStamp>EhV1Vxhd7tneQKTtcD/yjb8qjCA=11/8/2025 7:26:38 PM11/8/2025 7:25:18 PM</TimeStamp>
+        <ID>
+          <String>Apartment Rent WH</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>hbLxfgNQZ8gcPYtvkifrAeZ77pI=11/8/2025 9:13:21 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Pet Policy</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>kyGa4J2cZaJURcsAxTrd67PFONQ=11/8/2025 8:12:45 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Property</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>5FBE1W+6H/paMkLpow3Z7jTCTg8=11/9/2025 12:10:16 AM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Location</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>Dm6I5Ij1c2BlqMUo4c4S/tzzw9A=11/8/2025 8:23:51 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Price Type</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>CZnZ10LqPcmP/iugzpwsqBUGksM=11/8/2025 9:16:33 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Source</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>Z8AO/69mP34yhK25H9PRWSXRbfM=11/8/2025 11:45:38 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Date</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>QledVF9Si03SyJyk7xZiy7Qnrt8=11/8/2025 9:17:56 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Category</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>bHXxgQ90Sxs0jpqUU/9G++oxLao=11/8/2025 9:22:46 PM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Dim Amenity</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Dimension</Type>
+        <TimeStamp>NFImYUFv8O4ecf0a0vr/NuhqlUI=11/9/2025 7:11:48 PM11/9/2025 7:11:48 PM</TimeStamp>
+        <ID>
+          <String>Fact Rent Listing</String>
+        </ID>
+      </ObjectSnapshot>
+      <ObjectSnapshot>
+        <Type>Microsoft.AnalysisServices.Cube</Type>
+        <TimeStamp>x0RqkjBEkhVfrjV2XVYQxurKSmo=11/23/2025 12:50:46 AM11/8/2025 7:36:48 PMC/5vI22lqSAo4LrEcsmRQXMP9C8=11/23/2025 12:32:46 AM11/8/2025 7:36:48 PM</TimeStamp>
+        <ID>
+          <String>Apartment Rent WH</String>
+        </ID>
+      </ObjectSnapshot>
+    </ObjectSnapshots>
+    <DatabaseSnapshot>
+      <Type>Microsoft.AnalysisServices.Database</Type>
+      <TimeStamp>u/4qGyvQChKiBY9UnwG6kseqW1o=11/8/2025 7:08:04 PM11/8/2025 7:08:03 PM</TimeStamp>
+      <ID>
+        <String>SSAS_AparmentRent</String>
+      </ID>
+    </DatabaseSnapshot>
+    <Granularity>Coarse</Granularity>
+  </Snapshot>
+  <AssemblyLocations />
+  <ProcessingComplete>true</ProcessingComplete>
+  <LastDeployed>2025-11-22T17:50:54.496667Z</LastDeployed>
+</DeploymentSnapshot>

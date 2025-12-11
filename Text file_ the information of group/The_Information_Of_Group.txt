@@ -1,0 +1,53 @@
+GROUP MEMBERS:
+23520843 - Võ Ngọc Hoàng Lân
+23520462 - Nguyễn Minh Hiển
+
+member name: Võ Ngọc Hoàng Lân
+job:
+
+Chương 1: Tổng quan đề tài
+1.1.1 - 1.1.3: Viết lý do chọn đề tài, mô tả nguồn gốc dataset và định nghĩa các thuộc tính.
+1.1.5: Xác định 15 câu truy vấn nghiệp vụ (Business Questions) cần giải quyết.
+1.2: Thiết kế lược đồ kho dữ liệu (Star/Snowflake schema) và mô tả chi tiết các bảng Fact/Dim.
+
+Chương 2: Tích hợp dữ liệu (SSIS)
+2.1 - 2.2: Cài đặt môi trường Visual Studio, SQL Server và tạo Project.
+2.3.1 - 2.3.4: Thực hiện Data Flow tạo các bảng Dim cơ bản: Dim_Date, Dim_Location, Dim_Property, Dim_PriceType.
+2.3.9: Thực hiện Data Flow tạo bảng Fact_RentListing (Merge Join các bảng Dim với Fact_Raw).
+
+Chương 3: Phân tích OLAP (SSAS)
+3.1 - 3.3: Tạo Project SSAS, thiết lập Data Source và Data Source View.
+3.6: Thiết lập phân cấp (Hierarchy) cho Dim_Date và Dim_Location.
+3.7.1 - 3.7.8: Viết và chạy 8 câu truy vấn MDX đầu tiên (về thống kê số lượng, giá trung bình).
+
+Chương 4: Báo biểu (Power BI)
+4.1: Kết nối SSAS với Power BI và thực hiện 3 báo biểu phân tích (Top 5 bang, Tiện nghi phổ biến, Nguồn tin giá thấp).
+
+Chương 5: Khai thác dữ liệu (Data Mining)
+5.1 - 5.3: Xác định bài toán, xử lý dữ liệu (làm sạch, xử lý ngoại lai, One-Hot Encoding) bằng Python.
+5.4.1: Huấn luyện và đánh giá mô hình Random Forest Classifier.
+
+member name: Nguyễn Minh Hiển
+job:
+
+Chương 1: Tổng quan đề tài
+1.1.4: Viết code Python tiền xử lý dữ liệu thô (xử lý Null, thay thế ký tự lỗi, xuất file CSV sạch để import vào SSIS).
+
+Chương 2: Tích hợp dữ liệu (SSIS)
+2.3.5 - 2.3.8: Thực hiện Data Flow tạo các bảng Dim phức tạp cần tách chuỗi (Split): Dim_PetPolicy, Dim_Source, Dim_Category, Dim_Amenity.
+2.3.9 - 2.3.10: Xử lý bảng Bridge (Amenity_RentListing_Bridge) để nối quan hệ nhiều-nhiều.
+2.3.11 - 2.3.12: Tạo khóa ngoại và chạy kiểm tra luồng SSIS.
+
+Chương 3: Phân tích OLAP (SSAS)
+3.4 - 3.5: Tạo Cube, cấu hình các Dimensions (ẩn lỗi KeyDuplicate) và tạo các Measures tính toán.
+3.7.9 - 3.7.15: Viết và chạy 7 câu truy vấn MDX còn lại (các câu phức tạp về lọc, pivot).
+
+Chương 4: Báo biểu (Google Data Studio)
+4.2: Kết nối dữ liệu và thực hiện 3 báo biểu trên Google Data Studio (Phân tích loại hình giá rẻ, Tiện nghi giá thấp, Chính sách thú cưng).
+
+Chương 5: Khai thác dữ liệu (Data Mining)
+5.4.2 - 5.4.3: Huấn luyện và đánh giá mô hình XGBoost và K-Nearest Neighbors (KNN).
+5.4.4: So sánh hiệu suất 3 mô hình và viết kết luận chọn mô hình tối ưu.
+
+Cả 2 cùng làm:
+Chương 6: Tổng kết

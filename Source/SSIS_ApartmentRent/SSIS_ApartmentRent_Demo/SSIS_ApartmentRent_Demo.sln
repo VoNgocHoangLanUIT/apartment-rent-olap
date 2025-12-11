@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{C9674DCB-5085-4A16-B785-4C70DD1589BD}") = "SSIS_ApartmentRent_Demo", "SSIS_ApartmentRent_Demo.dtproj", "{1EECAE7C-64D5-98A0-3B8D-290672E6825F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Development|Default = Development|Default
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1EECAE7C-64D5-98A0-3B8D-290672E6825F}.Development|Default.ActiveCfg = Development
+		{1EECAE7C-64D5-98A0-3B8D-290672E6825F}.Development|Default.Build.0 = Development
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A71F6D59-C257-467B-A3CB-C72143C95EB6}
+	EndGlobalSection
+EndGlobal

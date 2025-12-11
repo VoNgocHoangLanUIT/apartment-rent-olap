@@ -1,0 +1,889 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="d2a8436b-9171-4e79-9214-49a5e4d7f506" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Apartment Rent WH</ID>
+  <Name>Apartment Rent WH</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="40" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-3409" scrolltop="158" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="95" x="18288" y="14203" backcolor="16119285" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Fact_RentListing" left="5322" top="4186" logicalid="20" controlid="1" masterid="0" hint1="0" hint2="0" width="3000" height="5249" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000081140000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Fact_RentListing" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Property" left="3094" top="12076" logicalid="21" controlid="2" masterid="0" hint1="0" hint2="0" width="3000" height="1947" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00009b070000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Property" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Source" left="10820" top="7061" logicalid="22" controlid="3" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Source" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_PetPolicy" left="6974" top="12424" logicalid="23" controlid="4" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_PetPolicy" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Category" left="518" top="9979" logicalid="24" controlid="5" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Category" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_PriceType" left="10845" top="9555" logicalid="25" controlid="6" masterid="0" hint1="0" hint2="0" width="3000" height="1488" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b0000d0050000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_PriceType" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Amenity" left="-678" top="3748" logicalid="26" controlid="7" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Amenity" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Amenity_RentListing_Bridge" left="419" top="6839" logicalid="27" controlid="8" masterid="0" hint1="0" hint2="0" width="3000" height="1588" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b000034060000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Amenity_RentListing_Bridge" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Date" left="8120" top="0" logicalid="28" controlid="9" masterid="0" hint1="0" hint2="0" width="3000" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Date" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="Dim_Location" left="2720" top="0" logicalid="29" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="2667" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000b80b00006b0a0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_Dim_Location" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="6975" top="9135" logicalid="30" controlid="11" masterid="0" hint1="0" hint2="0" width="799" height="3789" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_PetPolicy]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="1" sourceattachpoint="0" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="7374" y="12424" />
+              <point x="7374" y="10930" />
+              <point x="7372" y="10930" />
+              <point x="7372" y="9435" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="5295" top="9135" logicalid="31" controlid="12" masterid="0" hint1="0" hint2="0" width="799" height="3441" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_Property]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="1" sourceattachpoint="8" destattachpoint="1" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5694" y="12076" />
+              <point x="5694" y="10756" />
+              <point x="5722" y="10756" />
+              <point x="5722" y="9435" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3821" top="2168" logicalid="32" controlid="13" masterid="0" hint1="0" hint2="0" width="2201" height="2318" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_Location]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="10" destid="1" sourceattachpoint="5" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="4220" y="2667" />
+              <point x="4220" y="3426" />
+              <point x="5722" y="3426" />
+              <point x="5722" y="4186" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8022" top="8160" logicalid="33" controlid="14" masterid="0" hint1="0" hint2="0" width="3123" height="2539" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_PriceType]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="1" sourceattachpoint="12" destattachpoint="25" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10845" y="10299" />
+              <point x="9584" y="10299" />
+              <point x="9584" y="8460" />
+              <point x="8322" y="8460" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="8022" top="5410" logicalid="34" controlid="15" masterid="0" hint1="0" hint2="0" width="3098" height="2845" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_Source]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="1" sourceattachpoint="12" destattachpoint="15" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10820" y="7855" />
+              <point x="9571" y="7855" />
+              <point x="9571" y="5710" />
+              <point x="8322" y="5710" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="7072" top="2168" logicalid="35" controlid="16" masterid="0" hint1="0" hint2="0" width="2948" height="2318" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_Date]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="9" destid="1" sourceattachpoint="5" destattachpoint="6" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9620" y="2667" />
+              <point x="9620" y="3426" />
+              <point x="7372" y="3426" />
+              <point x="7372" y="4186" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3218" top="8160" logicalid="36" controlid="17" masterid="0" hint1="0" hint2="0" width="2404" height="3013" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Fact_Dim_Category]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="1" sourceattachpoint="13" destattachpoint="24" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="3518" y="10773" />
+              <point x="4420" y="10773" />
+              <point x="4420" y="8460" />
+              <point x="5322" y="8460" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3119" top="7333" logicalid="37" controlid="18" masterid="0" hint1="0" hint2="0" width="2503" height="977" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Amenity_RentListing_Bridge_RentListing]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="8" sourceattachpoint="22" destattachpoint="13" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="5322" y="7910" />
+              <point x="4371" y="7910" />
+              <point x="4371" y="7633" />
+              <point x="3419" y="7633" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="423" top="4837" logicalid="38" controlid="19" masterid="0" hint1="0" hint2="0" width="799" height="2302" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="1973790" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_Amenity_RentListing_Bridge_Amenity]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="7" destid="8" sourceattachpoint="5" destattachpoint="0" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="822" y="5336" />
+              <point x="822" y="6087" />
+              <point x="819" y="6087" />
+              <point x="819" y="6839" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-3409</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>158</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-678</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>95</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="b63fd21a-0b7c-4ff3-a1df-f69cdc738e39">
+      <ID>Dim Pet Policy</ID>
+      <Name>Dim Pet Policy</Name>
+      <DimensionID>Dim Pet Policy</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="4a3f5148-991b-4873-8ebe-14ede4903d11">
+          <AttributeID>Petpolicy Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="51cadb6d-7030-4e98-9094-b8de0e0ae48a">
+          <AttributeID>Petsallowed</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="ddbe84ef-05e8-4061-9673-e2a7c642d7b2">
+      <ID>Dim Property</ID>
+      <Name>Dim Property</Name>
+      <DimensionID>Dim Property</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="d304951e-0d2c-41df-b7b5-ba8003677b16">
+          <AttributeID>Property Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="076fd74c-e351-46c8-8b01-03d6a3e9ebcc">
+          <AttributeID>Bathrooms</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a3a4432c-a7d4-43ac-958b-0ba10e65eafe">
+          <AttributeID>Bedrooms</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="0252bac7-c971-43c2-b780-c38aa75c8999">
+      <ID>Dim Location</ID>
+      <Name>Dim Location</Name>
+      <DimensionID>Dim Location</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="fc2ddb75-2fbd-4b99-ab75-f2969e224942">
+          <AttributeID>Location Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="af813b17-1dfe-40e3-9c14-d5cb3808d8a7">
+          <AttributeID>Latitude</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d3056682-ef35-4d8b-9a26-be0d3420b6bf">
+          <AttributeID>Longitude</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9d568cb3-b109-4171-9b1c-de2896335848">
+          <AttributeID>Cityname</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="9a64ccfd-a3f8-49cd-b1c3-07952dc7f7f9">
+          <AttributeID>State</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="491a4f99-ef5a-4e73-8088-0709fe7a4f0d">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="4949f711-3c46-4bd5-a02c-b322ed7e6d75">
+      <ID>Dim Price Type</ID>
+      <Name>Dim Price Type</Name>
+      <DimensionID>Dim Price Type</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="3a4a6299-c850-4169-bd0f-25b9f294a02b">
+          <AttributeID>Pricetype Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7ded1f1f-f949-48c7-bea4-f34ccedca11e">
+          <AttributeID>Pricetype</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="eb5f186e-e882-4211-b481-e1293145f255">
+      <ID>Dim Source</ID>
+      <Name>Dim Source</Name>
+      <DimensionID>Dim Source</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ce6c832e-c5d0-430a-aba2-90b14a066189">
+          <AttributeID>Source Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="68ad4c3b-f67e-49d0-ac38-65a136769728">
+          <AttributeID>Sourcename</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e86cd8c6-f1e6-4af4-b4a4-b2e2ebb979fd">
+      <ID>Dim Date</ID>
+      <Name>Dim Date</Name>
+      <DimensionID>Dim Date</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="726c4756-a057-44bf-b52b-666efec7145d">
+          <AttributeID>Date Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6831435c-3e8c-4bfb-8366-9040833e723a">
+          <AttributeID>Day</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="97b8e711-9ba3-4faf-b01c-e3c3fd6a8ff2">
+          <AttributeID>Month</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1e5603c0-e806-420e-b7cc-63ff69b94bc7">
+          <AttributeID>Quarter</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="73ef314b-3326-4143-8583-60f8942d47f4">
+          <AttributeID>Year</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="94bfbf16-84f0-4770-a422-d5ba072baa33">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="8719d963-ae58-4ee0-8e7b-4fe940f95df5">
+      <ID>Dim Category</ID>
+      <Name>Dim Category</Name>
+      <DimensionID>Dim Category</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="2de0a303-7957-41ee-8df9-95b758f066cf">
+          <AttributeID>Category Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ef010b95-1804-41ca-bc4f-f611595663a8">
+          <AttributeID>Categorypath</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e5f3381c-36be-43c6-ad70-84bfb834031e">
+      <ID>Dim Amenity</ID>
+      <Name>Dim Amenity</Name>
+      <DimensionID>Dim Amenity</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="3c3fffe1-ed96-453c-a817-562ae838284b">
+          <AttributeID>Amenity Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ef72e356-fcd8-4632-a1bb-767a847faa25">
+          <AttributeID>Amenityname</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="3f5d8306-60b3-4c4c-86e6-f3db43e705e4">
+      <ID>Fact Rent Listing</ID>
+      <Name>Fact Rent Listing</Name>
+      <DimensionID>Fact Rent Listing</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="8f206058-8c97-42ae-8c38-901c99e2530e">
+          <AttributeID>Rentlisting Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2036af34-3a32-4384-afea-60ab5bd6ee6d">
+          <AttributeID>Hasphoto</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7239f377-1863-4b47-bed4-6602ab080c38">
+          <AttributeID>Feeflag</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="28c2acc1-6f46-441b-ada7-ee65850ba44f">
+          <AttributeID>Category Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="6721a245-a931-46fa-bd3b-81c7a79636e4">
+          <AttributeID>Date Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2ec82d1c-d560-4ddc-b940-85b0bd4cf9fe">
+          <AttributeID>Source Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e42a7f58-d4e2-4a64-8837-c9be2109a1d9">
+          <AttributeID>Pricetype Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d8921165-fc4a-44bb-b55d-8e7274fed2fc">
+          <AttributeID>Location Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a5330317-2224-471e-afa5-d4289887b7cb">
+          <AttributeID>Property Id</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="188bc76a-8a0c-4314-9d01-92056a5eeafa">
+          <AttributeID>Petpolicy Id</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="d8f5a383-7e09-40f0-bc4a-7dc6fa737961">
+      <ID>Fact Rent Listing</ID>
+      <Name>Fact Rent Listing</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="0c586204-4269-4114-8665-673e053402de">
+          <ID>Price</ID>
+          <Name>Price</Name>
+          <Source dwd:design-time-name="32dd4546-e2e2-4b54-9782-d6bbf123e095">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fd6605a0-7359-4030-b66d-ae8dbd6baef5">
+              <TableID>dbo_Fact_RentListing</TableID>
+              <ColumnID>price</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d5080bfe-ed63-4012-8a23-20882ee98d75">
+          <ID>Squarefeet</ID>
+          <Name>Squarefeet</Name>
+          <Source dwd:design-time-name="20e72f77-bafa-469a-ab62-02d0859a1f9a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="b5ea7076-df46-4628-b797-355e8b39e0ca">
+              <TableID>dbo_Fact_RentListing</TableID>
+              <ColumnID>squarefeet</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="677554c2-cd81-4d11-9c79-7d9724ce6c42">
+          <ID>Pricepersqft</ID>
+          <Name>Pricepersqft</Name>
+          <Source dwd:design-time-name="e819c53d-4304-4439-a48e-879459ba5250">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="339fde0c-599d-4c5a-a844-99325fcb5d11">
+              <TableID>dbo_Fact_RentListing</TableID>
+              <ColumnID>pricepersqft</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f62b09a1-5b3e-4964-bbe2-70061f1c3376">
+          <ID>Fact Rent Listing Count</ID>
+          <Name>Fact Rent Listing Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="5dd2d0fc-a96e-4300-87ea-304fba5dd8b0">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="06bfbd5e-63e9-48f8-bbff-8cf7f1aa1bd9">
+              <TableID>dbo_Fact_RentListing</TableID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="fdee549c-fa2b-463b-a6d2-724408d16d05">
+          <ID>Maximum Price</ID>
+          <Name>Maximum Price</Name>
+          <AggregateFunction>Max</AggregateFunction>
+          <Source dwd:design-time-name="98c3166d-1a67-4273-a2a5-b446beaeb044">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="38b086a7-a913-401e-83b9-4bdcdd0556cd">
+              <TableID>dbo_Fact_RentListing</TableID>
+              <ColumnID>price</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="083ac985-6d42-471d-a0c7-156a15deb57f">
+          <ID>Minimum Price</ID>
+          <Name>Minimum Price</Name>
+          <AggregateFunction>Min</AggregateFunction>
+          <Source dwd:design-time-name="25ddbf3e-911c-4d63-87c4-02eb2a586dd3">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="598397c4-090f-412b-89ee-d30e1c5567b2">
+              <TableID>dbo_Fact_RentListing</TableID>
+              <ColumnID>price</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="7a24b8a1-4829-43e7-9b2e-336dc09398c0">
+          <CubeDimensionID>Dim Pet Policy</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d97a6963-83d7-4448-9d1e-33938531faf1">
+              <AttributeID>Petpolicy Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="245ccd35-e3fe-4279-83f8-1cc745f709bd">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="d2b4dc49-de18-4f6b-8b8e-15f2f30661b9">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>petpolicy_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a6066e64-b5c3-4152-80ad-f6f6b53a1897">
+          <CubeDimensionID>Dim Property</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="82a78091-c408-49f8-b328-6a5d83c66e41">
+              <AttributeID>Property Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9660bd4c-428f-4f5c-9d75-af43a88a003c">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b3cbb363-e7d6-444f-9074-cfc2493d4365">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>property_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="81dcfbac-e045-4c19-8092-210adc6eb52c">
+          <CubeDimensionID>Dim Location</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="aa01642c-3a34-4f4b-9af4-6b258bf9b877">
+              <AttributeID>Location Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6ebc4970-41b7-41b1-840d-aec0ec242b9c">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="23658ecb-6b9e-4fe5-b095-164727608e31">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>location_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c1481fdb-0312-4b27-a95a-52f5373eb3ee">
+          <CubeDimensionID>Dim Price Type</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b512cb02-9675-45b9-83e6-08dc19b7f08e">
+              <AttributeID>Pricetype Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="2cbc85aa-8d26-4110-bb76-226191eabc82">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="a222f856-102c-42a6-b68a-8cd55e04b00d">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>pricetype_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a47c1075-3812-492e-ad3b-7eba8d3bb925">
+          <CubeDimensionID>Dim Source</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0ba17dfe-39c7-45e1-992a-c5e629f399e0">
+              <AttributeID>Source Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="f8449f31-ecc5-4667-b158-742d2fd33a43">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="6f652ab4-acd9-4cc0-98a6-c57ec133bbfd">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>source_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="564a9001-e45f-4cc7-bde9-05bbd97b39c7">
+          <CubeDimensionID>Dim Date</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a91ab39d-a4d8-46ee-a331-4d94c703a2d7">
+              <AttributeID>Date Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6d8fcbf1-c429-43f7-b1e8-45617f727018">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="59e120d8-389d-4296-ab73-3ce86adfb338">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>date_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="cfafabd5-ea95-4139-9e28-0471f1dae2a4">
+          <CubeDimensionID>Dim Category</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="293dfa39-5ce4-40c9-99ec-b51b989b020d">
+              <AttributeID>Category Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="a78e05f5-18f1-4ade-88ef-573d127ffa1a">
+                  <DataType>Integer</DataType>
+                  <NullProcessing>UnknownMember</NullProcessing>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="39d2cbab-83bf-45cf-a0ed-4f33a6ec360a">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>category_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="de715172-000b-4e07-ad28-4652b20e4893">
+          <CubeDimensionID>Fact Rent Listing</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="7101cfd7-9601-4f80-8b56-bc9aa956c832">
+              <AttributeID>Rentlisting Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ba2e3ceb-841e-4c48-8ad8-a1ae59f04f7b">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="5912e6a2-0457-4632-b6d1-c987271339e5">
+                    <TableID>dbo_Fact_RentListing</TableID>
+                    <ColumnID>rentlisting_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="ManyToManyMeasureGroupDimension" dwd:design-time-name="3bca09d8-25a9-471e-8d93-26974f7e7307">
+          <CubeDimensionID>Dim Amenity</CubeDimensionID>
+          <MeasureGroupID>Amenity Rent Listing Bridge</MeasureGroupID>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="9219e0e2-81d2-408b-af62-afef8b41fc28">
+      <ID>Amenity Rent Listing Bridge</ID>
+      <Name>Amenity Rent Listing Bridge</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="b3736100-6e38-4982-ab19-c01c94f45b84">
+          <ID>Amenity Rent Listing Bridge Count</ID>
+          <Name>Amenity Rent Listing Bridge Count</Name>
+          <AggregateFunction>Count</AggregateFunction>
+          <Source dwd:design-time-name="2c235a87-4934-47d9-87f9-04ba72869cbc">
+            <DataType>Integer</DataType>
+            <DataSize>4</DataSize>
+            <Source xsi:type="RowBinding" dwd:design-time-name="3807f570-8476-46f3-96fd-3028042c55e8">
+              <TableID>dbo_Amenity_RentListing_Bridge</TableID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="c6e10eb1-45bf-4341-a572-598e25fa4e07">
+          <CubeDimensionID>Fact Rent Listing</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="f7e96bc1-53cd-41b2-9de6-802a137115f5">
+              <AttributeID>Rentlisting Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="404a847f-2841-4028-9268-03b513c60118">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8b1fa44a-1ae0-4a26-be03-8924e28085d5">
+                    <TableID>dbo_Amenity_RentListing_Bridge</TableID>
+                    <ColumnID>rentlisting_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="39d4a3f5-77a8-4b95-94bd-35d164f35200">
+          <CubeDimensionID>Dim Amenity</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="0d205352-ed7c-40e2-a9ad-96f44ce64107">
+              <AttributeID>Amenity Id</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="31582e59-d740-4552-bc11-e8ab2d401b4a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="b64bcece-7761-4dd7-8281-f3ea40f65349">
+                    <TableID>dbo_Amenity_RentListing_Bridge</TableID>
+                    <ColumnID>amenity_id</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="1b63c3a2-70db-4eaf-bfae-4063ebf1c36b">
+    <DataSourceViewID>Apartment Rent WH</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="a1b3b66b-8c59-4aff-a0f7-39e4cfd66752">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>/*
+The CALCULATE command controls the aggregation of leaf cells in the cube.
+If the CALCULATE command is deleted or modified, the data within the cube is affected.
+You should edit this command only if you manually specify how the cube is aggregated.
+*/
+CALCULATE;     
+CREATE MEMBER CURRENTCUBE.[Measures].[Average Price]
+ AS Divide(
+   [Measures].[Price],
+   [Measures].[Fact Rent Listing Count]
+), 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Fact Rent Listing';     
+CREATE MEMBER CURRENTCUBE.[Measures].[Average Squarefeet]
+ AS Divide(
+   [Measures].[Squarefeet],
+   [Measures].[Fact Rent Listing Count]
+), 
+VISIBLE = 1 ,  ASSOCIATED_MEASURE_GROUP = 'Fact Rent Listing';     
+CREATE DYNAMIC SET CURRENTCUBE.[Cau6]
+ AS head(
+    order(
+        [Dim Location].[Cityname].[Cityname].Members,
+        [Measures].[Average Price],
+        DESC
+    ),
+    10
+);     
+CREATE DYNAMIC SET CURRENTCUBE.[Cau7]
+ AS head(
+    order(
+        [Dim Amenity].[Amenityname].[Amenityname].Members,
+        [Measures].[Amenity Rent Listing Bridge Count],
+        DESC
+    ),
+    10
+);     
+CREATE DYNAMIC SET CURRENTCUBE.[Cau10]
+ AS Filter(
+    [Dim Location].[Longitude].Members,
+    [Dim Location].[Longitude].CurrentMember.MemberValue &gt; -95
+);  
+CREATE DYNAMIC SET CURRENTCUBE.[Cau11]
+ AS FILTER(
+  [Dim Location].[S_C].[State].&amp;[NY].Children,
+  [Measures].[Average Price] &gt; 5000
+); </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>
